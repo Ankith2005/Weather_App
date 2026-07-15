@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    padding: 20px;
+}
+
+.weather-box {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.6s ease;
+}
+
+h1 {
+    margin-bottom: 25px;
+    color: #333;
+    font-size: 2rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #4facfe;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    border: none;
+    background: #2196f3;
+    color: white;
+    font-size: 15px;
+    font-weight: 500;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #1976d2;
+    transform: translateY(-2px);
+}
+
+#result {
+    margin-top: 15px;
+    animation: fadeIn 0.5s ease;
+}
+
+#result img {
+    width: 90px;
+    margin: 10px 0;
+}
+
+#result h2 {
+    margin: 10px 0;
+    color: #222;
+}
+
+#result p {
+    margin: 10px 0;
+    font-size: 17px;
+    color: #444;
+}
+
+.welcome {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.error {
+    color: #e53935;
+    font-weight: 600;
+}
+
+.loading {
+    color: #2196f3;
+    font-weight: 600;
+}
+
+.loader{
+
+    width:45px;
+    height:45px;
+
+    border:5px solid #ddd;
+    border-top:5px solid #2196f3;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin:auto;
+
+}
+
+@keyframes spin{
+
+0%{
+transform:rotate(0deg);
+}
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+
+    .weather-box {
+        padding: 20px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    #result p {
+        font-size: 15px;
+    }
+}
